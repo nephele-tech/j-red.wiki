@@ -58,6 +58,31 @@ All the basic Java classes included with Java are stored in a package called `ja
 
 * `com.nepheletech.jton.*`
 
-# Multiple outputs
+## Multiple Outputs
 
-The function edit dialog allows 
+The function edit dialog allows the number of outputs to be changed. If there is more than one output, an array of messages can be returned by the function to send to the outputs.
+
+This makes it easy to write a function that sends the message to different outputs depending on some condition. For example, this function would send anything on topic banana to the second output rather than the first:
+
+```java
+if ("banana".equals(msg.get("topic").getAsString(null))) {
+    return new JtonArray()
+        .push(JtonNull.INSTANCE)
+        .push(msg);
+} else {
+    return new JtonArray()
+        .push(msg)
+        .push(JtonNull.INSTANCE);
+}
+```
+
+The following example passes the original message as-is on the first output and a message containing the payload length is passed to the second output:
+
+```java
+JtonObject newMsg = new JtonObject()
+    .set("payload", msg.get("payload").getAsString().length());
+
+return new JtonArray()
+    .push(msg)
+    .push(newMsg);
+```
