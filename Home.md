@@ -2,6 +2,7 @@ Welcome to the j-red wiki!
 
 # The Core Nodes
 
+* [Function](Function)
 * [Template](Template)
 
 ## Template
