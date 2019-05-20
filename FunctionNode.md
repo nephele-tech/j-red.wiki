@@ -65,7 +65,7 @@ The function edit dialog allows the number of outputs to be changed. If there is
 This makes it easy to write a function that sends the message to different outputs depending on some condition. For example, this function would send anything on topic banana to the second output rather than the first:
 
 ```java
-if ("banana".equals(msg.get("topic").getAsString(null))) {
+if ("banana".equals(msg.getAsString("topic", null))) {
     return new JtonArray()
         .push(JtonNull.INSTANCE)
         .push(msg);
@@ -80,7 +80,7 @@ The following example passes the original message as-is on the first output and 
 
 ```java
 JtonObject newMsg = new JtonObject()
-    .set("payload", msg.get("payload").getAsString().length());
+    .set("payload", msg.getAsString("payload").length());
 
 return new JtonArray()
     .push(msg)
