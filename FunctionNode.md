@@ -10,13 +10,6 @@ JtonElement payload = msg.get("payload");
 
 Other nodes may attach their own properties to the message, and they should be described in their documentation.
 
-* Writing a Function
-* Sending to multiple outputs
-* Sending multiple messages
-* Sending messages asynchronously
-* Logging events
-* Handling errors
-
 ## Writing a Function
 
 The code entered into the Function node represents the _body_ of the function. The most simple function simply retyrns the message exactly as-is:
