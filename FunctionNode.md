@@ -86,3 +86,44 @@ return new JtonArray()
     .push(msg)
     .push(newMsg);
 ```
+
+## Multiple Messages
+
+A function can return multiple messages on an output by returning an array of messages within the returned array. When multiple messages are returned for an output, subsequent nodes will receive the messages one at a time in the order they were returned.
+
+In the following example, `msg1`, `msg2`, `msg3` will be sent to the first output. `msg4` will be sent to the second output.
+
+```java
+JtonObject msg1 = new JtonObject()
+    .set("payload", "first out of output 1");
+    
+JtonObject msg2 = new JtonObject()
+    .set("payload", "second out of output 1");
+    
+JtonObject msg3 = new JtonObject()
+    .set("payload", "third out of output 1");
+
+JtonObject msg4 = new JtonObject()
+    .set("payload", "only message from output 2");
+    
+return new JtonArray()
+    .push(new JtonArray()
+        .push(msg1)
+        .push(msg2)
+        .push(msg3))
+    .push(msg4);
+```
+
+The following example splits the received payload into individual words and returns a message for each of the words.
+
+```java
+JtonArray outputMsgs = new JtonArray();
+String[] words = msg.getAsString("payload", "").split(" ");
+for (String w : words) {
+    outputMsgs.push(new JtonObject()
+        .set("payload", w));
+}
+
+return new JtonArray()
+    .push(outputMsgs);
+```
