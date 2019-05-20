@@ -56,17 +56,7 @@ Here, pkg1 is the name of top-level package, and pkg2 is the name of subordinate
 
 All the basic Java classes included with Java are stored in a package called `java`. The fundamental language functions are stored in a package inside of the `java` package i.e., `java.lang`. Usually, you have to import every package or class which you want to use, but since Java is useless without a lot of the functionality in `java.lang` package, it is implicitly imported by the compiler for all the programs. Also implicitly imported are the following classes:
 
-* `com.veracloud.jton.JTON`
-* `com.veracloud.jton.JtonElement`
-* `com.veracloud.jton.JtonObject`
-* `com.veracloud.jton.JtonArray`
-* `com.veracloud.jton.JtonPrimitive`
-* `com.veracloud.jton.JtonNull`
-* `com.veracloud.jton.serialization.JsonSerializer`
-* `com.veracloud.jton.serialization.SerializationException`
-* `java.util.logging.Logger`
-* `java.util.logging.Level`
-
+* `com.nepheletech.jton.*`
 
 # Multiple outputs
 
