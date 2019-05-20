@@ -120,3 +120,59 @@ for (String w : words) {
 return new JtonArray()
     .push(outputMsgs);
 ```
+
+## Sending messages asynchronously
+
+If the function needs to perform an asynchronous action before sending a message it cannot return the message at the end of the function.
+
+Instead, it must make use of the `node.send()` function, passing in the message(s) to be sent. For example:
+
+```java
+new Thread() {
+    public void run() {
+        node.send(new JtonObject()
+            .set("payload", "asyc msg"));
+    }
+}.start();
+
+return null;
+```
+
+In the following example, `msg1`, `msg2`, `msg3` will be sent asynchronously to the first output. `msg4` will be sent asynchronously to the second output.
+
+```java
+new Thread() {
+    public void run() {
+        JtonObject msg1 = new JtonObject()
+            .set("payload", "first out of output 1");
+            
+        JtonObject msg2 = new JtonObject()
+            .set("payload", "second out of output 1");
+            
+        JtonObject msg3 = new JtonObject()
+            .set("payload", "third out of output 1");
+        
+        JtonObject msg4 = new JtonObject()
+            .set("payload", "only message from output 2");
+            
+        node.send(new JtonArray()
+            .push(new JtonArray()
+                .push(msg1)
+                .push(msg2)
+                .push(msg3))
+            .push(msg4));
+    }
+}.start();
+
+return null;
+```
+
+If you do use asynchronous callback code in your functions then you may need to tidy up any outstanding requests, or close any connections, whenever the flow gets re-deployed. You can do this by adding a stop event handler.
+
+```java
+node.setOnStopHandler(new Runnable() {
+    public void run() {
+        // tidy up any async code here - shutdown connections and so on.
+    }
+});
+```
