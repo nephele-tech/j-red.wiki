@@ -168,10 +168,10 @@ new Thread() {
 return null;
 ```
 
-If you do use asynchronous callback code in your functions then you may need to tidy up any outstanding requests, or close any connections, whenever the flow gets re-deployed. You can do this by adding a stop event handler.
+If you do use asynchronous callback code in your functions then you may need to tidy up any outstanding requests, or close any connections, whenever the flow gets re-deployed. You can do this by adding a `close` event handler.
 
 ```java
-node.setOnStopHandler(new Runnable() {
+node.setCloseHandler(new Runnable() {
     public void run() {
         // tidy up any async code here - shutdown connections and so on.
     }
