@@ -5,6 +5,12 @@ Welcome to the j-red wiki!
 * [Function](Function)
 * [Template](Template)
 
+## Function
+
+The Function node allows Java code to be run against the messages that are passed through it.
+
+A complete guide for using the Function node is available [here](FunctionNode).
+
 ## Template
 
 The Template node uses [Mustache.java](https://github.com/spullara/mustache.java) templating language to generate the result.
