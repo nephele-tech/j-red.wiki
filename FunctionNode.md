@@ -176,3 +176,16 @@ node.setCloseHandler(new Runnable() {
     }
 });
 ```
+## Logging events
+
+If a node needs to log something to the console, it can use one of the follow functions:
+
+```java
+node.log("Something happened");
+node.warn("Something happened you should know about");
+node.error("Oh no, something bad happened");
+```
+
+The warn and error messages also get sent to the flow editor debug tab.
+
+For finer grained logging, `node.trace()` and `node.debug()` are also available.
