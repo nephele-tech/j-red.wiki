@@ -275,19 +275,19 @@ The following objects are available within the Function node.
 * `node.getId()` : the id of the Function node
 * `node.getName()` : the name of the Function node
 * `node.setStatus(..)` : update the node status
-* `node.send(..) : send a message
+* `node.send(..)` : send a message
 
-### `context` : `JtonObject`
+### `context`
 
 * `context.get(..)` : get a node-scoped context property
 * `context.set(..)` : set a node-scoped context property
 
-### `flow` : `JtonObject`
+### `flow`
 
 * `flow.get(..)` : get a flow-scoped context property
 * `flow.set(..)` : set a flow-scoped context property
 
-### `global` : `JtonObject`
+### `global`
 
 * `global.get(..)` : get a global-scoped context property
 * `global.set(..)` : set a global-scoped context property
