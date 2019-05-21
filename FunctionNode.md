@@ -265,3 +265,42 @@ return msg;
 ```
 
 Any status updates can then also be caught by the Status node.
+
+## API Reference
+
+The following objects are available within the Function node.
+
+### `node`
+
+* `node.getId()` : the id of the Function node
+* `node.getName()` : the name of the Function node
+* `node.setStatus(..)` : update the node status
+* `node.send(..) : send a message
+
+### `context` : `JtonObject`
+
+* `context.get(..)` : get a node-scoped context property
+* `context.set(..)` : set a node-scoped context property
+
+### `flow` : `JtonObject`
+
+* `flow.get(..)` : get a flow-scoped context property
+* `flow.set(..)` : set a flow-scoped context property
+
+### `global` : `JtonObject`
+
+* `global.get(..)` : get a global-scoped context property
+* `global.set(..)` : set a global-scoped context property
+
+### JRedUtil
+
+* `JtonElement getObjectProperty(JtonObject msg, String expr)` : get a property of an object
+* `void setObjectProperty(final JtonObject msg, String prop, JtonElement value, boolean createMissing)` : set a property of an object
+* `JtonElement evaluateJSONataExpression(JtonObject msg, String expr)` : evaluate a JSONata expression
+* `byte[] toBuffer(JtonArray byteArray)` : 
+* `JtonArray toByteArray(byte[] buffer)` : 
+
+### JSonParser
+
+* `JtonElement parse(..)` : parses the specified JSON string into a parse tree
+
