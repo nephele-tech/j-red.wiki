@@ -244,7 +244,7 @@ return msg;
 
 ## Adding Status
 
-The function node can also provide it's own status decoration in the same way that other nodes can. To settle status, call the `node.status` method. For example:
+The function node can also provide it's own status decoration in the same way that other nodes can. To settle status, call the `node.setStatus(...)` method. For example:
 
 ```java
 node.status(new JtonObject()
