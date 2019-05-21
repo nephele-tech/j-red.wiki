@@ -259,7 +259,7 @@ node.status(new JtonObject()
 
 node.status("Just text status");
 
-node.status(null);   // to clear the status
+node.status(new JtonObject());   // to clear the status
 
 return msg;
 ```
