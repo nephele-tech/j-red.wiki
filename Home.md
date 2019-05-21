@@ -25,7 +25,7 @@ Will replace `{{payload}}` with the value of the message's `payload` property.
 
 By default, Mustache will replace certain characters with their HTML escape codes. To stop that happening, you can use triple braces: {{{payload}}}.
 
-Mustache supports simple loops on lists. For example, if `msg.payload` contains an array of names, such as: ["Nick", "Dave", "Claire"], the following template will create an HTML list of the names:
+Mustache supports simple loops on lists. For example, if `msg.payload` contains an array of names, such as: `["Nick", "Dave", "Claire"]`, the following template will create an HTML list of the names:
 
 ```mustache
 <ul>
