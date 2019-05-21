@@ -295,13 +295,11 @@ The following objects are available within the Function node.
 
 ### JRedUtil
 
-* `JtonElement getObjectProperty(JtonObject msg, String expr)` : get a property of an object
-* `void setObjectProperty(final JtonObject msg, String prop, JtonElement value, boolean createMissing)` : set a property of an object
-* `JtonElement evaluateJSONataExpression(JtonObject msg, String expr)` : evaluate a JSONata expression
-* `byte[] toBuffer(JtonArray byteArray)` : 
-* `JtonArray toByteArray(byte[] buffer)` : 
+* `getObjectProperty(..)` : get a property of an object
+* `setObjectProperty(..)` : set a property of an object
+* `evaluateJSONataExpression(..)` : evaluate a JSONata expression
 
 ### JSonParser
 
-* `JtonElement parse(..)` : parses the specified JSON string into a parse tree
+* `parse(..)` : parses the specified JSON string into a parse tree
 
