@@ -2,8 +2,21 @@ Welcome to the j-red wiki!
 
 # The Core Nodes
 
+* [Inject](#inject)
 * [Function](#function)
 * [Template](#template)
+
+## Inject
+
+The Inject node can be used to manual trigger a flow by clicking the node’s button within the editor. It can also be used to automatically trigger flows at regular intervals.
+
+The message sent by the Inject node can have its payload and topic properties set.
+
+The payload can be set to a variety of different types:
+
+* flow or global context property value
+* String, number, boolean, Buffer or Object
+* Timestamp in milliseconds since January 1st, 1970
 
 ## Function
 
