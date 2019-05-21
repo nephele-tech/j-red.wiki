@@ -197,3 +197,47 @@ If the function encounters an error that should halt the current flow, it should
 ```java
 throw new RuntimeException("hit an error");
 ```
+
+## Storing data
+
+Aside from the msg object, the function can also store data in the context store.
+
+TODO: More information about Context within J-RED is available here.
+
+In the Function node there are three predefined variables that can be used to access context:
+
+* `context` - the node's local context
+* `flow` - the flow scope context
+* `global` - the global scope context
+
+The following examples use `flow` context, but apply equally well to `context` and `global`.
+
+> Note: these predefined variables are a feature of the Function node. If you are creating a custom node, check the Creating Nodes guide for how to access context.
+
+To get a value from context:
+
+```java
+int val = flow.getAsInt("count");
+```
+
+To set a value:
+
+```java
+floe.set("count", 123);
+```
+
+The following example maintains a count of how many times the function has been run:
+
+```java
+// initialize the counter to 0 if it doesn't exist already
+int count = context.getAsInt("count", 0);
+count += 1;
+
+// store the value back
+context.set("count", count);
+
+// make it part of the outgoing msg object
+msg.set("payload", count);
+
+return msg;
+```
