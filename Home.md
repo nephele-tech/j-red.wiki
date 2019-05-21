@@ -30,7 +30,16 @@ Mustache supports simple loops on lists. For example, if `msg.payload` contains 
 ```mustache
 <ul>
 {{#payload}}
-  <li>{{.}}</li>
+  <li>{{asString}}</li>
 {{/payload}}
 </ul>
 ```
+```html
+<ul>
+  <li>Nick</li>
+  <li>Dave</li>
+  <li>Claire</li>
+</ul>
+```
+
+The node will set the configured message or context property with the result of the template. If the template generates valid JSON or YAML content, it can be configured to parse the result to the corresponding JavaScript Object.
