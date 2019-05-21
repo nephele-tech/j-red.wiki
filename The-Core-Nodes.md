@@ -1,5 +1,6 @@
+The J-RED palette includes a default set of nodes that are the basic building blocks for creating flows. This page highlights the core set you should know about.
 
-# The Core Nodes
+All nodes include documentation you can see in the Info sidebar tab when you select a node.
 
 * [Inject](#inject)
 * [Debug](#debug)
@@ -8,7 +9,7 @@
 * [Switch](#switch)
 * [Template](#template)
 
-## Inject
+# Inject
 
 The Inject node can be used to manual trigger a flow by clicking the node’s button within the editor. It can also be used to automatically trigger flows at regular intervals.
 
@@ -20,7 +21,7 @@ The payload can be set to a variety of different types:
 * String, number, boolean, Buffer or Object
 * Timestamp in milliseconds since January 1st, 1970
 
-## Debug
+# Debug
 
 The Debug node can be used to display messages in the Debug sidebar within the editor.
 
@@ -34,13 +35,13 @@ The node can also be configured to send all messages to the runtime log, or to s
 
 The page on [Working with messages](WorkingWithMessages) gives more information about using the Debug sidebar.
 
-## Function
+# Function
 
 The Function node allows Java code to be run against the messages that are passed through it.
 
 A complete guide for using the Function node is available [here](FunctionNode).
 
-## Change
+# Change
 
 The Change node be used to modify a message’s properties and set context properties without having to resort to a Function node.
 
@@ -53,7 +54,7 @@ Each node can be configured with multiple operations that are applied in order. 
 
 When setting a property, the value can also be the result of a JSONata expression. JSONata is a declarative query and transformation language for JSON data.
 
-## Switch
+# Switch
 
 The Switch node allows messages to be routed to different branches of a flow by evaluating a set of rules against each message.
 
