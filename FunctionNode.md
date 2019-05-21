@@ -47,7 +47,7 @@ Below is the general form of the `import` statement for a java function:
 
 Here, pkg1 is the name of top-level package, and pkg2 is the name of subordinate package inside outer package separated by dot (.). Finally, you specify an explicit _classname_, or a star (*), that indicates that the Java compiler should import the full package.
 
-All the basic Java classes included with Java are stored in a package called `java`. The fundamental language functions are stored in a package inside of the `java` package i.e., `java.lang`. Usually, you have to import every package or class which you want to use, but since Java is useless without a lot of the functionality in `java.lang` package, it is implicitly imported by the compiler for all the programs. Also implicitly imported are the following classes:
+All the basic Java classes included with Java are stored in a package called `java`. The fundamental language functions are stored in a package inside of the `java` package i.e., `java.lang`. Usually, you have to import every package or class which you want to use, but since Java is useless without a lot of the functionality in `java.lang` package, it is implicitly imported by the compiler for all the programs. Also implicitly imported by J-RED runtime are the following packages/classes:
 
 * `com.nepheletech.jton.*`
 * `com.nepheletech.jred.runtime.util.JRedUtil`
