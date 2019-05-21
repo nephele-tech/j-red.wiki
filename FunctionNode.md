@@ -223,7 +223,7 @@ int val = flow.getAsInt("count");
 To set a value:
 
 ```java
-floe.set("count", 123);
+flow.set("count", 123);
 ```
 
 The following example maintains a count of how many times the function has been run:
@@ -241,3 +241,27 @@ msg.set("payload", count);
 
 return msg;
 ```
+
+## Adding Status
+
+The function node can also provide it's own status decoration in the same way that other nodes can. To settle status, call the `node.status` method. For example:
+
+```java
+node.status(new JtonObject()
+    .set("fill", "red")
+    .set("shape", "ring")
+    .set("text", "disconnected"));
+    
+node.status(new JtonObject()
+    .set("fill", "green")
+    .set("shape", "dot")
+    .set("text", "connected"));
+
+node.status("Just text status");
+
+node.status(null);   // to clear the status
+
+return msg;
+```
+
+Any status updates can then also be caught by the Status node.
