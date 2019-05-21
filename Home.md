@@ -42,4 +42,4 @@ Mustache supports simple loops on lists. For example, if `msg.payload` contains 
 </ul>
 ```
 
-The node will set the configured message or context property with the result of the template. If the template generates valid JSON or YAML content, it can be configured to parse the result to the corresponding JavaScript Object.
+The node will set the configured message or context property with the result of the template. If the template generates valid JSON or YAML content, it can be configured to parse the result to the corresponding `JtonObject`.
