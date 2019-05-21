@@ -39,7 +39,7 @@ The page on [Working with messages](WorkingWithMessages) gives more information 
 
 The Function node allows Java code to be run against the messages that are passed through it.
 
-A complete guide for using the Function node is available [here](FunctionNode).
+A complete guide for using the Function node is available [here](Function-Node).
 
 # Change
 
