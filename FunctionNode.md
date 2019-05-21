@@ -31,7 +31,7 @@ JtonObject newMsg = new JtonObject()
 return newMsg;
 ```
 
-> Note: constructing a new message object will lose any message properties of the received message. This will break some flows, for example the HTTP In/Response flow requires the `msg.req` and `msg.res` properties to be preserved end-to-end. In general, function nodes should return the messages object they were passed having mage any changes to its properties.
+> Note: constructing a new message object will lose any message properties of the received message. This will break some flows, for example the HTTP In/Response flow requires the `msg.req` and `msg.res` properties to be preserved end-to-end. In general, function nodes should return the messages object they were passed having made any changes to its properties.
 
 ## Java `import` statement
 
