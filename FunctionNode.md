@@ -189,3 +189,11 @@ node.error("Oh no, something bad happened");
 The warn and error messages also get sent to the flow editor debug tab.
 
 For finer grained logging, `node.trace()` and `node.debug()` are also available.
+
+## Handling errors
+
+If the function encounters an error that should halt the current flow, it should return `null`. To trigger a Catch node on the same tab, the function should throw a Java runtime exception:
+
+```java
+throw new RuntimeException("hit an error");
+```
