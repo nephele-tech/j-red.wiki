@@ -39,7 +39,7 @@ In Java, the `import` statement is used to bring certain classes or the entire p
 
 The `import` statement is a convenience to the programmer and is not technically needed to write complete Java program. If you are going to refer to some few dozen classes into your function, the `import` statement will save a lot of time and typing also.
 
-Below is the general form of the import statement for a java function:
+Below is the general form of the `import` statement for a java function:
 
 ```java
 //@import pkg1[.pkg2].classname
