@@ -297,7 +297,7 @@ The following objects are available within the Function node.
 
 * `getObjectProperty(..)` : get a property of an object
 * `setObjectProperty(..)` : set a property of an object
-* `evaluateJSONPathExpression(..)` : evaluate a JSONPath expression
+* `evaluateJsonPathExpression(..)` : evaluate a [JsonPath](https://github.com/json-path/JsonPath) expression
 
 ### JSonParser
 
